@@ -2,7 +2,7 @@
 
 #include <glad/glad.h>
 #include <vector>
-#include "blockTexture.h"
+#include "../other/blockTexture.h"
 
 
 class Texture {

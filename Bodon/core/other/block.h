@@ -1,7 +1,7 @@
 #pragma once
 
 #include <vector>
-#include "../header/texture.h"
+#include "../texture/texture.h"
 #include "blockTexture.h"
 
 class Block {

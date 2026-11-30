@@ -1,4 +1,4 @@
-#include "../header/renderer.h"
+#include "renderer.h"
 
 Renderer::Renderer() {
 	glGenVertexArrays(1, &m_VAO);

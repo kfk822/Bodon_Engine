@@ -1,4 +1,4 @@
-#include "../header/texture.h"
+#include "texture.h"
 
 #define STB_IMAGE_IMPLEMENTATION
 #include <STB/stb_image.h>

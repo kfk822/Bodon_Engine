@@ -3,7 +3,7 @@
 #include <vector>
 #include <glad/glad.h>
 
-#include "../header/block.h"
+#include "../other/block.h"
 
 class Renderer {
 private:

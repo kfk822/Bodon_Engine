@@ -2,12 +2,14 @@
 x64/
 build/
 bin/
+bin-int/
 obj/
 
 # Compiled files
 *.o
 *.obj
 *.exe
+!premake5.exe
 *.out
 
 # CMake
@@ -18,6 +20,11 @@ Makefile
 
 # Visual Studio
 .vs/
+*.vcxproj
+*.vcxproj.filters
+*.slnx
+*.vcxproj
+*.vcxproj.user
 
 
 # VS Code

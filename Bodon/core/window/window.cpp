@@ -1,4 +1,4 @@
-#include "../header/window.h"
+#include "../window/window.h"
 
 Window::Window(const char* name, float width, float height) : m_Width(width), m_Height(height) {
 	glfwInit();

@@ -1,12 +1,12 @@
-#include "includes.h"
+#include "Bodon.h"
 
 void processInput(Input& input, Window& window, Camera& camera, float deltaTime);
 
 int main() {
 
-	Window window("2D_Sandbox_Engine", 800, 600);
+	Window window("Bodon_Engine_Sandbox", 800, 600);
 	Renderer renderer;
-	Shader shader("src/shaders/vertexShader.vs", "src/shaders/fragmentShader.fs");
+	Shader shader("assets/shaders/vertexShader.vs", "assets/shaders/fragmentShader.fs");
 	Input input(window.m_Window);
 	Camera camera(window.m_Width, window.m_Height);
 

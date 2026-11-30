@@ -1,10 +1,12 @@
-# 2D Sandbox Engine
+# Bodon Engine
 
-A small 2D sandbox game engine written in **C++ and OpenGL**.
+'Bödön Engine' is a small 2D sandbox game engine written in **C++ and OpenGL**.
 
 This project started as a way to learn and better understand low-level game development, graphics programming, and game architecture without relying on a high-level game engine.
 
 The goal is not to build a production-ready engine from the beginning, but to gradually develop the project while learning what works, what doesn't, and why.
+
+![Bodon Engine Screenshot](media/screenshot.png)
 
 ## Current Features
 
@@ -65,10 +67,28 @@ This means the codebase will probably change significantly over time.
 * **GLFW**
 * **GLAD**
 * **GLSL**
+* **GLM**
+* **stb_image**
+* **Premake5**
 
-## Build
 
-You can only build the project with visual studio for now, later Premake5 will be added to the project.
+## This project uses Premake5 to generate Visual Studio project files
+
+### Prerequisites
+
+* Windows (x64)
+* Visual Studio 2026 (with C++ desktop development workload)
+
+### Build
+
+```bash
+git clone https://github.com/kfk822/Bodon_Engine
+cd Bodon_Engine
+```
+
+* Run 'GenerateProjects.bat' in the root directory
+* Open Bodon_Engine.slnx in Visual Studio.
+* Select your desired configuration (Debug or Release) and x64 platform, then press F5 to build and run.
 
 ## Status
 
